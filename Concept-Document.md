@@ -15,7 +15,7 @@
 5. [The Premise](#5-the-premise) 
     1. [Game Setting](#i-game-setting)
     2. [Player's role](#ii-Players-Role)
-Level Design Style Example(#Level-design-style-example)
+[Level Design Style Example](#Level-design-style-example)
 
 ##  
 # 1. Game Overview
