@@ -16,8 +16,8 @@
     1. [Game Setting](#i-game-setting)
     2. [Player's role](#ii-Players-Role)
 
-<br>
-Level Design Style Example(#Level-design-style-example)
+
+[Level Design Style Example](#Level-design-style-example)
 
 ##  
 # 1. Game Overview
