@@ -55,6 +55,7 @@ Any PC with a browser to open the game on will run the game.
 - Strategize and optimize your animal usage
 
 ### i. Sub-Objectives
+- Managing the possible actions other players can do
 
 #
 # 5. The Premise
