@@ -56,6 +56,8 @@ Any PC with a browser to open the game on will run the game.
 
 - Collect animals to complete bundles
 - Strategize and optimize your animal usage
+- Lock players out of bundles by completing it first
+- Manage your points to steal, claim, and complete bundles.
 
 ### i. Sub-Objectives
 - Managing the possible actions other players can do
