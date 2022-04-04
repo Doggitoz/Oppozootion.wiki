@@ -24,18 +24,18 @@
 * TITLE: Zoo
 * PLATFORM: PC
 * GENRE: TBA
-* RATING: TBA
-* TARGET: TBA
+* RATING: Everyone
+* TARGET: Strategy Game Enthusiasts
 
 ### ii. High Concept
-
+[title] aims to be a point gathering strategy game where players compete to collect resources through a communal board. It will feature 8 animals to collect and gather in order to complete bundles and reward the player with points. Players need to balance completing objectives quickly and keeping options open for more powerful objectives. Be careful, other plays can steal your animals!
   
->   
-> 
+> Push your zoo to glory in this point-based deceptive Eurogame styled video game!
+> Insert catchy phrase here
 #
 # 2. Game Features
 ### i. Unique Selling Points
- 
+ - Competitive Interactions
 ### ii. Other Key Features
 
 #
