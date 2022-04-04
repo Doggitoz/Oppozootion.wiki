@@ -4,7 +4,7 @@
 # Table of Contents
 
 1. [Game Overview](#1-Game-Overview)  
-    1. [Specifics](#11-Specifics)  
+    1. [Specifics](#1i-Specifics)  
     2. [High Concept](#12-High-Concept)  
 2. Game Features  
     1. Unique Selling Point  
