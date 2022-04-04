@@ -20,10 +20,12 @@
 ##  
 # 1. Game Overview
 ### i. Specifics
-**Title**: 
-**Genre**:  
-**Rating**: 
-**Target Market**: 
+
+* TITLE: Zoo
+* PLATFORM: PC
+* GENRE: TBA
+* RATING: TBA
+* TARGET: TBA
 
 ### ii. High Concept
 
