@@ -1,4 +1,4 @@
-# Title: Intended Mechanics <br> Name: Coleton Wheeler <br> Document Version: 2.10.22
+# Title:  <br> Name:  <br> Document Version: 
 
 
 # Table of Contents
