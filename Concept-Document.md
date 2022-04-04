@@ -11,6 +11,7 @@
     2. [Key Features](#ii-Other-Key-Features)
 3. [Platform Requirements](#3-Platform-requirements)
 4. [Game Objectives](#4-Game-Objectives)
+    1. [Sub-Objectives](#i-sub-objectives)
 5. [Game Synopsis](#5-Game-Synopsis) 
     1. [Story setting](#i-game-setting)
     2. [Player's role](#ii-Player's-Role)
