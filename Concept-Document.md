@@ -1,4 +1,6 @@
-# Title: Zoo <br> Contributors: Coleton Wheeler <br> Ben Jenkins <br> Bobby Ouyang <br> Document Version: 4.4.2022
+# Title: Zoo <br> Contributors: <br>
+Coleton Wheeler <br> Ben Jenkins <br> Bobby Ouyang <br> 
+Document Version: 4.4.2022
 
 
 # Table of Contents
