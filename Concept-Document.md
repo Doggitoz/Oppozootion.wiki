@@ -8,12 +8,12 @@
     2. [High Concept](#ii-high-concept)  
 2. [Game Features](#2-game-features)
     1. [Unique Selling Point](#i-Unique-Selling-Points)
-    2. [Key Features]()
-3. [Platform Requirements]()
-4. [Game Objectives]()
-5. [Game Synopsis]() 
-    1. [Story setting]()
-    2. [Player's role]()
+    2. [Key Features](#ii-Other-Key-Features)
+3. [Platform Requirements](#3-Platform-requirements)
+4. [Game Objectives](#4-Game-Objectives)
+5. [Game Synopsis](#5-Game-Synopsis) 
+    1. [Story setting](#i-game-setting)
+    2. [Player's role](#ii-Player's-Role)
 ##  
 # 1. Game Overview
 ### i. Specifics
