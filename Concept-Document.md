@@ -62,8 +62,11 @@ Any PC with a browser to open the game on will run the game.
 
 ### i. Game Setting
 
+You are an ambitious new zookeeper looking to compete against neighboring zoos. Your goal is to attract customers through unique combinations of animals. The more extravagant the better!
+
 ### ii. Player's Role
 
+To provide opposition to other zookeepers (players) and pose a challenge to their success.
 
 # Level design style example:
 
