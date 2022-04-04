@@ -1,1 +1,55 @@
-Welcome to the Rename wiki!
+# Title: Intended Mechanics <br> Name: Coleton Wheeler <br> Document Version: 2.10.22
+
+
+# Table of Contents
+
+1. Game Overview  
+    1. Specifics  
+    2. High Concept  
+2. Game Features  
+    1. Unique Selling Point  
+    2. Key Features  
+3. Platform Requirements  
+4. Game Objectives  
+5. Game Synopsis  
+    1. Story setting  
+    2. Player's role  
+##  
+# 1. Game Overview
+### i. Specifics
+**Title**: 
+**Genre**:  
+**Rating**: 
+**Target Market**: 
+
+### ii. High Concept
+
+  
+>   
+> 
+#
+# 2. Game Features
+### i. Unique Selling Points
+ 
+### ii. Other Key Features
+
+#
+# 3. Platform requirements
+
+#
+# 4. Game Objectives
+
+### i. Sub-Objectives
+
+#
+# 5. The Premise
+
+### i. Game Setting
+
+### ii. Player's Role
+
+
+# Level design style example:
+
+
+
