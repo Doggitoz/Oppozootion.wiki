@@ -3,7 +3,7 @@
 
 # Table of Contents
 
-1. Game Overview  
+1. [Game Overview](#1-Game-Overview)  
     1. Specifics  
     2. High Concept  
 2. Game Features  
