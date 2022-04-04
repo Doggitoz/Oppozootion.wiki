@@ -14,7 +14,8 @@
     1. [Sub-Objectives](#i-sub-objectives)
 5. [The Premise](#5-the-premise) 
     1. [Game Setting](#i-game-setting)
-    2. [Player's role](#ii-Players-Role)<br />
+    2. [Player's role](#ii-Players-Role)
+<br />
 [Level Design Style Example](#Level-design-style-example)
 
 ##  
