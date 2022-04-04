@@ -40,7 +40,7 @@
 
 #
 # 3. Platform requirements
-
+Any PC with a browser to open the game on will run the game.
 #
 # 4. Game Objectives
 
