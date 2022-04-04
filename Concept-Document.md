@@ -13,8 +13,8 @@
 4. [Game Objectives](#4-Game-Objectives)
     1. [Sub-Objectives](#i-sub-objectives)
 5. [The Premise](#5-the-premise) 
-    1. [Story setting](#i-game-setting)
-    2. [Player's role](#ii-Player's-Role)
+    1. [Game Setting](#i-game-setting)
+    2. [Player's role](#ii-Players-Role)
 ##  
 # 1. Game Overview
 ### i. Specifics
