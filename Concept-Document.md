@@ -33,7 +33,8 @@
 Oppozootion aims to be a point gathering strategy game where players compete to collect resources through a communal board. It will feature 8 animals to collect and gather in order to complete bundles and reward the player with points. Players need to balance completing objectives quickly and keeping options open for more powerful objectives. Be careful, other plays can steal your animals!
   
 > Push your zoo to glory in this point-based deceptive Eurogame styled video game!
-> Insert catchy phrase here
+<br>
+> Do you have what it takes to rise to the top of the predatory zookeeping industry?
 #
 # 2. Game Features
 ### i. Unique Selling Points
