@@ -35,9 +35,12 @@
 #
 # 2. Game Features
 ### i. Unique Selling Points
- - Competitive Interactions
+- Competitive Interactions
+- Many viable and unique strategies to win
+- Twist on the classic Eurogame genre
 ### ii. Other Key Features
-
+- Unique bundle completion. If one player completes one, the others can’t.
+- Stealing animals and thwarting other player’s plans.
 #
 
 # 3. Platform requirements
