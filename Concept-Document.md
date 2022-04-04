@@ -6,14 +6,14 @@
 1. [Game Overview](#1-Game-Overview)  
     1. [Specifics](#i-specifics)  
     2. [High Concept](#ii-high-concept)  
-2. Game Features  
-    1. Unique Selling Point  
-    2. Key Features  
-3. Platform Requirements  
-4. Game Objectives  
-5. Game Synopsis  
-    1. Story setting  
-    2. Player's role  
+2. [Game Features](#2-game-features)
+    1. [Unique Selling Point](#i-Unique-Selling-Points)
+    2. [Key Features]()
+3. [Platform Requirements]()
+4. [Game Objectives]()
+5. [Game Synopsis]() 
+    1. [Story setting]()
+    2. [Player's role]()
 ##  
 # 1. Game Overview
 ### i. Specifics
