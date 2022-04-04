@@ -5,7 +5,7 @@
 
 1. [Game Overview](#1-Game-Overview)  
     1. [Specifics](#i-specifics)  
-    2. [High Concept](#12-High-Concept)  
+    2. [High Concept](#ii-high-concept)  
 2. Game Features  
     1. Unique Selling Point  
     2. Key Features  
