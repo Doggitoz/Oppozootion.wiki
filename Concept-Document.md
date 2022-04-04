@@ -1,4 +1,4 @@
-# Title: Zoo <br> Contributors: <br> * Coleton Wheeler <br> * Ben Jenkins <br> * Bobby Ouyang <br> Document Version: 4.4.2022
+# Title: Oppozootion <br> Contributors: <br> * Coleton Wheeler <br> * Ben Jenkins <br> * Bobby Ouyang <br> Document Version: 4.4.2022
 
 
 # Table of Contents
@@ -23,14 +23,14 @@
 # 1. Game Overview
 ### i. Specifics
 
-* TITLE: Zoo
+* TITLE: Oppozootion 
 * PLATFORM: PC
-* GENRE: TBA
+* GENRE: Strategy/Eurogame
 * RATING: Everyone
 * TARGET: Strategy Game Enthusiasts
 
 ### ii. High Concept
-[title] aims to be a point gathering strategy game where players compete to collect resources through a communal board. It will feature 8 animals to collect and gather in order to complete bundles and reward the player with points. Players need to balance completing objectives quickly and keeping options open for more powerful objectives. Be careful, other plays can steal your animals!
+Oppozootion aims to be a point gathering strategy game where players compete to collect resources through a communal board. It will feature 8 animals to collect and gather in order to complete bundles and reward the player with points. Players need to balance completing objectives quickly and keeping options open for more powerful objectives. Be careful, other plays can steal your animals!
   
 > Push your zoo to glory in this point-based deceptive Eurogame styled video game!
 > Insert catchy phrase here
