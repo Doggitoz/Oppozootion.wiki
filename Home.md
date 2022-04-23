@@ -3,5 +3,3 @@
 * [Asset List](https://github.com/Doggitoz/Oppozootion/wiki/Asset-List)
 * [Class List](https://github.com/Doggitoz/Oppozootion/wiki/Class-List)
 * [Concept Document](https://github.com/Doggitoz/Oppozootion/wiki/Concept-Document)
-* 
-* 
