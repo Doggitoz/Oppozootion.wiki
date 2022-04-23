@@ -4,13 +4,13 @@
 ## Version 1 (April 18, 2022)
 
 ##Different Animals
-| Animals | File Name |
+| Animals | File Location |
 | --- | --- |
-| K| |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
+| Bear| `Assets/Animals_Sprite/bear.jpeg` |
+| Buffalo |  |
+| Fox |  |
+| Goat |  |
+| Kangaroo |  |
+| Koala |  |
+| Lion |  |
+| Snake |  |
