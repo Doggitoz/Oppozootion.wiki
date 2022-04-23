@@ -19,7 +19,7 @@ Source: https://www.freepik.com/free-vector/set-wild-animals_4317342.htm#query=a
 | Snake | `Assets/Animals_Sprite/snake.jpeg` |
 
 
-UI Assets    
+## UI Assets    
 | UI Name | File Location |
 | :---: | :---: |
 | name | `directory` |
