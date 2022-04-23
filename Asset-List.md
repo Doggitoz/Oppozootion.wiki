@@ -3,8 +3,8 @@
 ## Developer: Bobby, Ben, Colton, Anupam
 ## Version 1 (April 18, 2022)
 
-Different Animals 
 -
+Different Animals 
 Source: https://www.freepik.com/free-vector/set-wild-animals_4317342.htm#query=animals&position=2&from_view=search
 
 | Animals | File Location |
