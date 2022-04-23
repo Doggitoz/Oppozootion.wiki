@@ -1,4 +1,2 @@
-We tried to keep the code neat, meaning that there are enough indentions to differentiate lines of code. Added comments in various lines to explain what they do. 
-
----
+We tried our best to follow the normal coding practice in the industry. Such as the lowerCamelCase naming convention. Also, we tried to make the best and full names for methods/variables for recognization purposes. Example ( bundleInventory instead of bdlInv). We tried to keep our loops minimal, meaning it will take the least runtime and be clean enough that unnecessary steps are taken out. Example ( if the variable is boolean, we would just use the variable instead of seeing if that variable is equal to null or not). Other aspects such as indentions were also applied to our code for best readability. Also, we tried our best to make comments when necessary for methods. 
 
