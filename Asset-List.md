@@ -5,7 +5,7 @@
 
 ##Different Animals
 | Animals | File Location |
-| --- | --- |
+| :---: | :---: |
 | Bear| `Assets/Animals_Sprite/bear.jpeg` |
 | Buffalo | `Assets/Animals_Sprite/buffalo.jpeg` |
 | Fox | `Assets/Animals_Sprite/fox.jpeg` |
