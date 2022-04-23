@@ -2,4 +2,3 @@ We tried to keep the code neat, meaning that there are enough indentions to diff
 
 ---
 
-## UML Diagram
