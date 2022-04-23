@@ -17,3 +17,10 @@ Source: https://www.freepik.com/free-vector/set-wild-animals_4317342.htm#query=a
 | Koala | `Assets/Animals_Sprite/koala.jpeg` |
 | Lion | `Assets/Animals_Sprite/lion.jpeg` |
 | Snake | `Assets/Animals_Sprite/snake.jpeg` |
+
+
+UI Assets    
+| UI Name | File Location |
+| :---: | :---: |
+| name | `directory` |
+| name | `directory` |
