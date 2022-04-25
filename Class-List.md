@@ -8,3 +8,24 @@ This script controlled the starting menu screen that gave the options to start, 
 HUDCanvas communicated between the elements of the UI that displayed important information such as players score and time left in their turn and the game manager.
 
 ---
+
+* class 
+description
+* class
+description
+
+---
+
+* class 
+description
+* class
+description
+
+---
+
+* class 
+description
+* class
+description
+
+
