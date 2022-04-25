@@ -14,11 +14,11 @@ HUDCanvas communicated between the elements of the UI that displayed important i
 * DrawArea  
  This script controls creating new Animal and Bundle cards for player's to take from. If a card is taken from the Draw Area, then at the end of that player's turn, it will draw new ones to replace the taken cards.
 * HoverScript  
- This script determines whether a card is being hovered over by a player. If a player clicks on that card, it will determine who clicked on it and begin the process of moving that card to the correct player's iniventory.
+ This script determines whether a card is being hovered over by a player. If a player clicks on that card, it will determine who clicked on it and begin the process of moving that card to the correct player's inventory.
 ---
 
-* class 
-description
+* BundleScript  
+This script creates the bundles that player's are racing to compete. It determines the type of animals and the number of those animals needed to complete the bundle and earn points.
 * class
 description
 
