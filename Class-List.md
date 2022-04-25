@@ -23,9 +23,11 @@ description
 
 ---
 
-* class 
-description
-* class
-description
+* CamSwtich 
+Switch the camera angle when the player press either "1" or "2" on the keyboard.
+* ScriptableObj
+Creates the scriptable objects for the animals 
+* Inventory
+A system that keeps track of what a player's card has, and has the ability and add/remove cards to players.
 
 
