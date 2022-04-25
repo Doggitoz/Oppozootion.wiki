@@ -19,8 +19,8 @@ HUDCanvas communicated between the elements of the UI that displayed important i
 
 * BundleScript  
 This script creates the bundles that player's are racing to compete. It determines the type of animals and the number of those animals needed to complete the bundle and earn points.
-* class
-description
+* AIScript  
+This script determines what move the AI players will take on their turn. An AI can draw 2 animal cards or draw a bundle card, and complete a bundle on their turn. AI player's are more likely to draw animal cards as needed.
 
 ---
 
