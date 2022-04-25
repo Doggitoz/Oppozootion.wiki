@@ -9,11 +9,12 @@ HUDCanvas communicated between the elements of the UI that displayed important i
 
 ---
 
-* class 
-description
-* class
-description
-
+* PlayerScript
+This script controls the physical location of the cards in a player's inventory. It updates with every card that is added to and taken out of a player's inventory.
+* DrawArea
+This script controls creating new Animal and Bundle cards for player's to take from. If a card is taken from the Draw Area, then at the end of that player's turn, it will draw new ones to replace the taken cards.
+* HoverScript
+This script determines whether a card is being hovered over by a player. If a player clicks on that card, it will determine who clicked on it and begin the process of moving that card to the correct player's iniventory.
 ---
 
 * class 
