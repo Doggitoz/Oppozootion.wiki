@@ -1,3 +1,8 @@
+#Asset List
+## Game Title: Oppozootion
+## Developer: Bobby, Ben, Colton, Anupam
+## Version 1 (April 18, 2022)
+
 # TABLE OF CONTENTS
 
 * [Asset List](https://github.com/Doggitoz/Oppozootion/wiki/Asset-List)
