@@ -1,5 +1,5 @@
 ## Game Title: Oppozootion
-## Developer: Bobby, Ben, Colton, Anupam
+## Developer: Bobby, Ben, Coleton, Anupam
 ## Version 1 (April 18, 2022)
 
 # TABLE OF CONTENTS
